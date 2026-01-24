@@ -1,42 +1,135 @@
-# sv
+# Vibeship Academy
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+An interactive vibe coding education platform built with SvelteKit 5, Tailwind CSS v4, and TypeScript.
 
-## Creating a project
+## Features
 
-If you're seeing this, you've probably already done this step. Congrats!
+- **10+ Learning Modules**: From terminal basics to deployment
+- **Interactive Components**: Terminal sandbox, code playground, quizzes
+- **Gamification**: XP system, levels, achievements
+- **Progress Tracking**: localStorage persistence across sessions
+- **Deep Dives**: Optional modules on clean code, security, and maintainability
+- **Badge System**: Certificate of completion for graduates
 
-```sh
-# create a new project
-npx sv create my-app
+## Tech Stack
+
+- **Framework**: SvelteKit 2 with Svelte 5 runes
+- **Styling**: Tailwind CSS v4 with Vibeship Design System
+- **Language**: TypeScript (strict mode)
+- **Deployment**: Vercel
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm or pnpm
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/your-org/vibeship-academy.git
+cd vibeship-academy
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
 ```
 
-To recreate this project with the same configuration:
+Visit `http://localhost:5173` to see the application.
 
-```sh
-# recreate this project
-npx sv create --template minimal --types ts --no-install .
+## Project Structure
+
+```
+src/
+├── lib/
+│   ├── components/
+│   │   ├── interactive/     # Terminal, Code Playground, Quiz
+│   │   ├── layout/          # Header, Sidebar, Footer
+│   │   └── module/          # Module layout components
+│   ├── stores/              # Svelte stores (progress, etc.)
+│   └── types/               # TypeScript definitions
+├── routes/
+│   ├── learn/               # Learning modules
+│   │   ├── terminal/
+│   │   ├── claude-code/
+│   │   ├── welcome/
+│   │   ├── prd/
+│   │   ├── architecture/
+│   │   ├── deploy/
+│   │   └── ...
+│   ├── assessment/          # Skill assessment
+│   └── progress/            # Progress dashboard
+└── app.css                  # Global styles + Tailwind config
 ```
 
-## Developing
+## Curriculum
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+### Core Modules
+1. Terminal Fundamentals
+2. Claude Code Integration
+3. Welcome & First Win
+4. PRD Writing
+5. Project Architecture
+6. Build & Deploy
+7. Cloud Account Setup
+8. Choosing Your Tools
+9. IDE Configuration
 
-```sh
+### Deep Dives (Optional)
+- Clean Code
+- Maintainable Code
+- Security Basics
+
+### Graduation
+- Badge & Certificate
+
+## Development
+
+```bash
+# Run development server
 npm run dev
 
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
+# Type check
+npm run check
 
-## Building
-
-To create a production version of your app:
-
-```sh
+# Build for production
 npm run build
+
+# Preview production build
+npm run preview
 ```
 
-You can preview the production build with `npm run preview`.
+## Deployment
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+The project is configured for Vercel deployment:
+
+```bash
+# Install Vercel CLI
+npm i -g vercel
+
+# Deploy
+vercel
+```
+
+Or connect your repository to Vercel for automatic deployments.
+
+## Design System
+
+The project uses the Vibeship Design System:
+
+- **Colors**: Teal accent (`#14b8a6`), dark backgrounds
+- **Typography**: System fonts with monospace for code
+- **Components**: Square/sharp aesthetic (no rounded corners)
+- **Spacing**: Consistent padding/margins using Tailwind
+
+## License
+
+MIT
+
+---
+
+Built with Claude Code and the Vibeship workflow.
