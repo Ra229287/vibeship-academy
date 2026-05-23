@@ -1,3 +1,4 @@
+``` 
 import { browser } from '$app/environment';
 import type { ModuleProgress } from '$lib/types/modules';
 
@@ -243,3 +244,4 @@ function createProgressStore() {
 }
 
 export const progressStore = createProgressStore();
+```
